@@ -1,0 +1,21 @@
+# MANIFEST.in
+# Controls which non-Python files are included in the source distribution (sdist)
+
+include README.md
+include LICENSE
+include pyproject.toml
+include requirements.txt
+include requirements-dev.txt
+
+recursive-include tests *.py
+recursive-include examples *.py
+
+# Exclude compiled files and cache
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude *.pyo
+global-exclude .DS_Store
+prune .pytest_cache
+prune dist
+prune build
+prune *.egg-info

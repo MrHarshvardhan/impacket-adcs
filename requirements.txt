@@ -1,0 +1,6 @@
+# requirements.txt — runtime dependencies
+# These mirror install_requires in setup.py
+
+impacket>=0.11.0
+cryptography>=3.4
+pyasn1>=0.4
